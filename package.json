@@ -23,7 +23,7 @@
     "android:build": "cd android && ./gradlew assembleDebug"
   },
   "devDependencies": {
-    "electron": "^33.2.0",
+    "electron": "^42.11.16",
     "electron-builder": "^25.1.8",
     "@capacitor/cli": "^6.2.0"
   },
